@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alex Morgan | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <span class="logo">AM</span>
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#calendar">Calendar</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="about">
+        <div class="about-box">
+            <div class="avatar">AM</div>
+            <div class="about-text">
+                <h1>Alex Morgan</h1>
+                <p class="tagline">CS Student @ State University</p>
+                <p>Hi! I'm a second year computer science student. I enjoy building web apps, learning new technologies, and drinking too much coffee. Currently looking for a summer internship.</p>
+                <p>Email: alex.morgan@university.edu &nbsp;|&nbsp; GitHub: github.com/alexmorgan</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills">
+        <h2>Skills</h2>
+        <div class="skills-grid">
+            <div class="skill-card">HTML / CSS</div>
+            <div class="skill-card">JavaScript</div>
+            <div class="skill-card">Python</div>
+            <div class="skill-card">Java</div>
+            <div class="skill-card">Git</div>
+            <div class="skill-card">SQL</div>
+            <div class="skill-card">React (learning)</div>
+            <div class="skill-card">Linux</div>
+        </div>
+    </section>
+
+    <section id="projects">
+        <h2>Projects</h2>
+        <div class="projects-grid">
+            <div class="project-card">
+                <h3>Todo App</h3>
+                <p>A simple todo list built with vanilla JS. Supports adding, deleting, and marking tasks as done. Data saved in localStorage.</p>
+                <span class="tag">JavaScript</span>
+                <span class="tag">HTML</span>
+                <span class="tag">CSS</span>
+            </div>
+            <div class="project-card">
+                <h3>Weather CLI</h3>
+                <p>Command line tool in Python that fetches current weather data using the OpenWeather API and displays it in the terminal.</p>
+                <span class="tag">Python</span>
+                <span class="tag">API</span>
+            </div>
+            <div class="project-card">
+                <h3>Student Grade Tracker</h3>
+                <p>Java desktop app that lets students log their grades per subject and calculates their GPA automatically.</p>
+                <span class="tag">Java</span>
+                <span class="tag">Swing</span>
+            </div>
+            <div class="project-card">
+                <h3>This Portfolio</h3>
+                <p>My personal portfolio site built from scratch as part of Web Development Lab 1. No frameworks used.</p>
+                <span class="tag">HTML</span>
+                <span class="tag">CSS</span>
+                <span class="tag">JavaScript</span>
+            </div>
+        </div>
+    </section>
+
+    <section id="calendar">
+        <h2>Calendar</h2>
+        <div class="calendar-wrapper">
+            <div class="cal-header">
+                <button id="prev-btn">&larr;</button>
+                <span id="month-year"></span>
+                <button id="next-btn">&rarr;</button>
+            </div>
+            <div class="cal-days-header">
+                <span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span>
+            </div>
+            <div class="cal-grid" id="cal-grid"></div>
+        </div>
+    </section>
+
+    <footer>
+        <p>Made by Alex Morgan &mdash; Web Dev Lab 1 &mdash; 2025</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
